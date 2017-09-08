@@ -94,15 +94,23 @@ This course meets twice a week and will follow a lecture/studio format. Equal ti
 An example class week:
 
 WED Schedule
+
 10:30 - 11:00 Announcements and Class Updates
+
 11:00 - 11:30 Lecture
+
 11:30 - 12:00 In-Class Exercise
+
 12:00 - 12:20 Exercise Review and Assignments
 
 FRI Schedule
+
 10:30 - 11:00 Assignment Discussion and Review
+
 11:00 - 11:30 Lecture
+
 11:30 - 12:00 In-Class Exercise
+
 12:00 - 12:20 Exercise Review and Assignments
 
 **READINGS**
@@ -209,7 +217,7 @@ Please review NYU’s School of Engineering’s academic dishonesty policy in it
 All work for this class must be your own and specific to this semester. Any work recycled from other classes or from another, non-original source will be rejected with serious implications for the student. Plagiarism, knowingly representing the words or ideas of another as one’s own work in any academic exercise, is absolutely unacceptable. Any student who commits plagiarism must re-do the assignment for a grade no higher than a D. In fact, a D is the highest possible course grade for any student who commits plagiarism. Please use the MLA or Chicago Manual style for citing and documenting source material.
 This includes copying code for other sources, using code from other sources with only slight modifications and using code from other sources without a reference.
 
-SCHEDULE 
+**SCHEDULE** 
 
 This subject is scheduled to change depending of the pace of the class.
 
@@ -219,11 +227,13 @@ A guest speaker will come in a speak with the class, and will be scheduled depen
 
 **Week 1 (9/6, 9/8):** Intro to Course
 
-Wednesday 9/6/2017 First Day of Class
+**Wednesday 9/6/2017 First Day of Class**
 
 **Week 2 (9/13, 9/15):** Pixels, Processing, Interaction
 
 **Week 3 (9/20, 9/22):** Variables, Conditions, and Loops
+
+**MON 9/18 Last Day to Drop/Add**
 
 **Week 4 (9/27, 9/29):** Functions, Objects
 
@@ -241,7 +251,7 @@ Wednesday 9/6/2017 First Day of Class
 
 **Week 10 (11/8, 11/10):** Draw, Variables, Response
 
-**MON 11/6:** Last day to use the Term Withdrawal Form 
+**MON 11/6: Last Day to Withdraw from Class**
 
 **Week 11 (11/15, 11/17):**  Translate, Rotate, Scale
 
@@ -251,8 +261,8 @@ Wednesday 9/6/2017 First Day of Class
 
 **WEEK 14 (12/6, 12,8):** Final Project Workshop
 
-WEEK 15 (12/13, 12/15): Final Project Workshop
+**WEEK 15 (12/13, 12/15):** Final Project Workshop
 
-Friday 12/15/2017 Last Day of Class
+**Friday 12/15/2017 Last Day of Class**
 
-FINAL WEEK (12/20, 12/22): Final Project Presentations
+**FINAL WEEK (12/20, 12/22):** Final Project Presentations
