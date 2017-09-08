@@ -57,7 +57,7 @@ In the beginning we will take a procedural approach to programming and then take
 
 We will explore many projects, gather inspirations, and design our own applications to share with each other. Prototyping, testing, and improving our creative coding practice as we go.
 
-In the second half of class we will work online, using p5.js coding in javascript. We will extend our reach out to stars and constellations of the internet.
+In the second half of class we will work online, using p5.js coding in javascript.
 [https://p5js.org](https://p5js.org)
 
 Finding similarities and celebrating the differences of the two languages will deepen our understanding of coding. Looking to the web to find ways to tell our stories, we will explore humor, interaction, geometry, poetry.
@@ -136,10 +136,19 @@ Is Located at 5 MetroTech Center
 
 [p5.js](https://p5js.org)
 
+[GitHub]
+(https://github.com)
+
+[DM-UY-1133-C-CreativeCoding-DeNardo repo]
+(https://github.com/IDMNYU/DM-UY-1133-C-CreativeCoding-DeNardo)
+
 [OpenProcessing]
 (https://www.openprocessing.org/class/56559)
 
 Class code for OpenProcessing: 311EF8
+
+[Slack]
+(https://slack.com)
 
 **GRADING & ATTENDANCE POLICY**
 
@@ -160,8 +169,7 @@ Grading is based on a Percentage System:
 
 * Class Participation: 40%
 * Self Assessments: 10%
-* “Assignment 1”: 5%
-* Midterm Project: 15%
+* Midterm Project: 20%
 * Final Project:  30%
 
 
@@ -201,156 +209,50 @@ Please review NYU’s School of Engineering’s academic dishonesty policy in it
 All work for this class must be your own and specific to this semester. Any work recycled from other classes or from another, non-original source will be rejected with serious implications for the student. Plagiarism, knowingly representing the words or ideas of another as one’s own work in any academic exercise, is absolutely unacceptable. Any student who commits plagiarism must re-do the assignment for a grade no higher than a D. In fact, a D is the highest possible course grade for any student who commits plagiarism. Please use the MLA or Chicago Manual style for citing and documenting source material.
 This includes copying code for other sources, using code from other sources with only slight modifications and using code from other sources without a reference.
 
-**SCHEDULE**
+SCHEDULE 
 
-**Part I: Getting Started; Creative Coding in Processing, Java**
+This subject is scheduled to change depending of the pace of the class.
 
-**WEEK 1:** Intro to Course;  Pixels, Processing, Interaction
+A guest speaker will come in a speak with the class, and will be scheduled depending on their availability.
 
-**WED 9/6:** Syllabus, Slack, GitHub, and Open Processing Video Homework: Coding Train Learning Processing Chapters 1-3
+**PART I: Getting Started; Creative Coding in Processing, Java**
 
-**FRI 9/8:** Chapters 1-3 Pixels, Processing, Interaction In-Class Exercises and Sharing 
+**Week 1 (9/6, 9/8):** Intro to Course
 
-_Reading Homework:_ Learning Processing Chapters 4-6: Variables, Conditions, and Loops
+Wednesday 9/6/2017 First Day of Class
 
-_Video Homework:_ Coding Train Learning Processing 4-6
-<br></br>
+**Week 2 (9/13, 9/15):** Pixels, Processing, Interaction
 
-**WEEK 2:** Variables, Conditions, and Loops
+**Week 3 (9/20, 9/22):** Variables, Conditions, and Loops
 
-**WED 9/13:** Variables, Conditions, and Loops
-Lecture
- 
-**FRI 9/15:** Review of Learning Processing Chapters 4-6: Variables, Conditions, and Loops
+**Week 4 (9/27, 9/29):** Functions, Objects
 
-In-Class Exercises
+**Week 5 (10/4):** Arrays; Midterm assigned
 
-_Reading Homework:_ Learning Processing Chapters 7-8 Functions, Objects
-<br></br>
+**Week 6 (10/11, 10/13):** Algorithms, Functions, Libraries
 
-**WEEK 3:** Functions, Objects
+**Week 7 (10/18, 10/20):** Mathematics, Translation and Rotation in 3D
 
-**MON 9/18**
-Last Day to Drop/Add Classes.
+**Week 8 (10/25, 10/27):** Images, Video; Midterm Due
 
-**WED 9/20:** Functions, Objects
-In-Class Exercise
+**Week 9 (11/1):** Text, Data Input Data Streams
 
-**Assignment 1**
+**PART II: p5.js and JavaScript**
 
-_Video Homework:_ Coding Train Learning Processing 7-8: Functions, Object Oriented Programming
+**Week 10 (11/8, 11/10):** Draw, Variables, Response
 
-**FRI 9/22:** 
-Review of Video Homework: Coding Train Learning Processing 7-8: Functions, OOP
-Group Review of 1st Iteration of Assignment 1 and Feedback
+**MON 11/6:** Last day to use the Term Withdrawal Form 
 
-_Video Homework:_ Learning Processing 9: Arrays
-<br></br>
+**Week 11 (11/15, 11/17):**  Translate, Rotate, Scale
 
-**WEEK 4:** Arrays; Algorithms, Debugging, Libraries
- 
-**WED 9/27** 
-Review of Video Homework: Learning Processing 9: Arrays
-In-Class Exercises
+**Week 12:** Thanksgiving Recess; **Final Project Proposals Due**
 
-_Reading Homework:_ Learning Processing Chapters 10-12  Algorithms, Debugging, Libraries
- 
-_Midterm Assignment:_ Due Week 6
+**Week 13 (11/28, 12/1):** Media, Motion, Functions
 
-**FRI 9/29**
-Learning Processing Chapters 10-12  Algorithms, Debugging, Libraries
-In-Class Exercises
+**WEEK 14 (12/6, 12,8):** Final Project Workshop
 
-_Video Homework:_ Coding Train Intro to Processing 10 and 11: Images and Pixels; Video
-<br></br>
+WEEK 15 (12/13, 12/15): Final Project Workshop
 
-**WEEK 5:** Images and Pixels, Video, Music
+Friday 12/15/2017 Last Day of Class
 
-**WED 10/4**
-Group Review of Exercises for Coding Train 10 and 11 
-In-Class Exercises
-
-_Reading homework:_ Chapter 20 and 21 Making Noise
-
-_Video Homework:_ Coding Train 13
-
-**FRI 10/6** 
-Lecture on Learning Processing Chapter 20 and 21 Making Noise
-In-Class Exercises 
-<br></br>
-
-**Part II: p5.js: JavaScript, html, rss**
-<br></br>
-
-**WEEK 6:** Midterm Week; Intro to p5.js
-
-**WED 10/11** 
-Group Review of Midterm Assignment
-
-**FRI 10/13** 
-_Video Homework:_Coding Train 1-6 Foundations of Programming in JavaScript - p5.js 
-<br></br>
-
-**WEEK 7:** In-Class Exercises w p5.Js
-
-**WED 10/18** 
-In-Class Lecture from Coding Train 1-6 Foundations of Programming in JavaScript - p5.js
-
-**FRI 10/20:** 
-In-Class Exercises from Coding Train 1-6 Foundations of Programming in JavaScript - p5.js
-
-_Video Homework:_ Coding Train 7 Foundations of Programming in JavaScript - p5.js: HTML / CSS / DOM 
-<br></br>
-
-**WEEK 8:** p5.js and HTML / CSS / DOM
-Discussion on Coding Train 7 Foundations of Programming in JavaScript - p5.js: HTML / CSS / DOM
- 
-**WED 10/25**
-In-Class Exercises
-
-**FRI 10/27**
-In-Class Exercises from Coding Train 7: HTML / CSS / DOM
- 
-_Video Homework:_ Coding Train 8 Foundations of Programming in JavaScript - p5.js Working with Data
-<br></br>
-
-**WEEK 9:** Assignment of Final Project; Kinect tutorial
- 
-**WED 11/1:** Processing Kinect Tutorial; Brainstorming and Research Discussion for Final Project
-
-FRI 11/3: NO CLASS (Tentative; To be confirmed by OCT)
-<br></br>
-
-**WEEK 10:** Perlin Noise Workshop; Final Project Review and Approval
-
-**MON 11/6:**
-Last day to use the Term Withdrawal Form to submit a fall semester term withdrawal request or submit a request to withdraw from a course. Students should consult the academic calendar of their home school for specific deadlines pertaining to course withdrawal for the term.
-
-**WED 11/8:** Perlin Noise Workshop
-
-**FRI 11/10:** Final Project Review and Approval
-<br></br>
-
-**WEEK 11:** 
-Final Project Workshop
-
-**WED 11/15**
-
-**FRI 11/17**
-<br></br>
-
-**WEEK 12:** 11/22-11/26 Thanksgiving Recess
-<br></br>
-
-**WEEK 13:** Final Project Workshop
-
-**WED 11/28**
-
-**FRI 12/1**
-<br></br>
-
-**WEEK 14:** FINAL PROJECT PRESENTATIONS
-
-**WED 12/6**
-
-**FRI 12/8**
+FINAL WEEK (12/20, 12/22): Final Project Presentations
