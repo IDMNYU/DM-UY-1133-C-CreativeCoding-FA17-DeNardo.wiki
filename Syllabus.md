@@ -93,7 +93,7 @@ This course meets twice a week and will follow a lecture/studio format. Equal ti
 
 An example class week:
 
-WED Schedule
+**WED Schedule**
 
 10:30 - 11:00 Announcements and Class Updates
 
@@ -103,7 +103,7 @@ WED Schedule
 
 12:00 - 12:20 Exercise Review and Assignments
 
-FRI Schedule
+**FRI Schedule**
 
 10:30 - 11:00 Assignment Discussion and Review
 
