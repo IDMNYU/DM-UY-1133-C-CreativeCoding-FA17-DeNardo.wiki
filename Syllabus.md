@@ -266,3 +266,19 @@ A guest speaker will come in a speak with the class, and will be scheduled depen
 **Friday 12/15/2017 Last Day of Class**
 
 **FINAL WEEK (12/20, 12/22):** Final Project Presentations
+
+Have a Great Class!
+
+（ΦωΦ）	((ΦωΦ))	(*ΦωΦ*)
+(=ΦｴΦ=)	(ΦωΦ)	(ΦзΦ)
+(Ф∀Ф)	(ФДФ)	（三ФÅФ三）
+<(*ΦωΦ*)>	|ΦωΦ|	ヾ(*ΦωΦ)ﾉ
+٩(ↀДↀ)۶	(ↀДↀ)✧	(ↀДↀ)
+(ↀДↀ)⁼³₌₃	(=ↀωↀ=)✧	(๑ↀᆺↀ๑)✧
+(=ↀωↀ=)	(●ↀωↀ●)	(๑ↀᆺↀ๑)
+ლ(=ↀωↀ=)ლ	ლ(●ↀωↀ●)ლ	^ↀᴥↀ^
+～((Φ◇Φ)‡	ヽ(ΦωΦヽ)	(ﾉΦωΦ)ﾉ
+(ΦωΦσ)σ	]*ΦωΦ)ノ	(*Φ皿Φ*)
+（ФоФ)	(=ΦÅΦ=)	ฅ(*ΦωΦ*) ฅ
+(ﾉ*ФωФ)ﾉ		
+
