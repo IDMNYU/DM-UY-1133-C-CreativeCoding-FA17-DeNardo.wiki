@@ -9,3 +9,7 @@ Open Play with p5.js: Try to make something similar to the Shape Worship assignm
 Submit it to the [Open Processing Class Page](https://www.openprocessing.org/class/56559/)
 
 MIDTERM ASSIGNMENT DUE 10/27
+
+VIDEO:
+
+[Coding Train: p5.js DOM](https://www.youtube.com/watch?v=URSH0QpxKo8&list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
