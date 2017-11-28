@@ -3,7 +3,7 @@
 LECTURE
 intro to p5.js discussion of differences in scripting btw JAVA and JavaScript
 
-ASSIGNMENT (OP #13, 14, 15)
+ASSIGNMENT (OP #13)
 Open Play with p5.js: Try to make something similar to the Shape Worship assignment from the first class.
 
 Submit it to the [Open Processing Class Page](https://www.openprocessing.org/class/56559/)
