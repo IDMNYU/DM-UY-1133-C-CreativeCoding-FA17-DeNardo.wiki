@@ -1,4 +1,4 @@
-(WED 10/4, FRI 10/6 NO CLASS)
+(WED 10/4)
 
 LECTURE:
 What is OOP?
