@@ -13,4 +13,4 @@ ASSIGNMENT(S) (OP #8)
 
 Create a class using architecture as a theme
 
-[Submit to Open Processing Class Page](https://www.openprocessing.org/class/56559/)
+Submit to [Open Processing Class Page](https://www.openprocessing.org/class/56559/)
