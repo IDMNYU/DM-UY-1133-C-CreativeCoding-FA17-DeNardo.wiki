@@ -1,3 +1,5 @@
+WED (9/6), FRI (9/8) 
+
 [Syllabus](https://github.com/IDMNYU/DM-UY-1133-C-CreativeCoding-FA17-DeNardo/wiki/Syllabus)
 
 Lecture:
