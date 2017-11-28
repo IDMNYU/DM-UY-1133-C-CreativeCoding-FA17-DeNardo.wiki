@@ -8,6 +8,6 @@ Group assignment which references images from the internet and applies them to a
 
 Submit to the [Open Processing Class Page](https://www.openprocessing.org/class/56559/)
 
-VIDEOS:
+VIDEO Assignments:
 
 [Coding Train: Intro to p5.js](https://www.youtube.com/watch?v=8j0UDiN7my4&list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
